@@ -65,7 +65,6 @@ This repository (`umutxyp/MusicBot`, version 17) is the public, self-hostable ve
 | [Deployment](Deployment) | Running it around the clock: VPS, hosting panels, sharding, logs, backups |
 | [Troubleshooting](Troubleshooting) | Real error messages and how to fix them, plus an FAQ |
 | [Contributing](Contributing) | Tests, code style, adding commands and languages, reporting bugs and security issues |
-| [Türkçe Rehber](Turkce-Rehber) | Kurulum, ayarlar ve kullanım için Türkçe rehber |
 
 ---
 
